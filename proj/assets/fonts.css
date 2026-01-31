@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+Full black background
+body, html {
+    background-color: #000000 ;
+    color: #ffffff ;
+}
+
+/* Main container */
+div {
+    background-color: #000000 ;
+    color: #ffffff ;
+}
+
+/* Plot backgrounds */
+.plotly .modebar {
+    display: none ;
+}
+
+g > text {
+    fill: #1a1414 ;
+}
+
+/* Graphs - black background, white text */
+div._dash-graph {
+    background-color: #111111 ;
+}
+
+.plot-container {
+    background-color: #111111 ;
+}
+
+/* Sliders - black track, green thumb */
+.rc-slider-rail {
+    background-color: #333333 ;
+}
+
+.rc-slider-track {
+    background-color: #1DB954 ; /* Spotify green */
+}
+
+.rc-slider-handle {
+    background-color: #1DB954 ;
+    border-color: #1DB954 ;
+}
+
+/* Dropdowns - black background, white text */
+.Select-control {
+    background-color: #222222 ;
+    color: #ffffff ;
+    border-color: #444444 ;
+}
+
+.Select-menu-outer {
+    background-color: #222222 ;
+}
+
+.Select-option {
+    background-color: #222222 ;
+    color: #ffffff ;
+}
+
+.Select-option.is-focused {
+    background-color: #1DB954 ;
+}
+
+/* Buttons */
+button {
+    background-color: #1DB954 ;
+    color: #000000 ;
+    border: none ;
+}
+
+button:hover {
+    background-color: #17a34a ;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff ;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1DB954;
+    border-radius: 4px;
+} 
